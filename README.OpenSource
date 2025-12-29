@@ -1,23 +1,12 @@
 [
     
     {
-        "Name": "minimp3",
-        "License": " CC0-1.0 license",
+        "Name": "minimp3-cj",
+        "License": "CC0-1.0 license",
         "License File": "LICENSE.CCO v1.0",
-        "Version Number": " v1.0 ",
-        "Owner": "lieff"
+        "Version Number": "v1.0 ",
+        "Owner": "knower"
         "Upstream URL": "https://github.com/lieff/minimp3",
-        "Description": " Minimalistic MP3 decoder single header library"
-    }
-    ,
-
-    {
-        "Name": "minimp3_cj",
-        "License": "MIT License",
-        "License File": "LICENSE",
-        "Version Number": " v1.0 ",
-        "Owner": "知予"
-        "Upstream URL": "https://gitcode.com/knower/minimp3_cj",
-        "Description": " MP3 decoder library ported from minimp3.h to Cangjie language. Add support for output as WAV audio files."
+        "Description": "A high-performance MP3 decoder written entirely in Cangjie, re-implemented based on the famous minimp3 C library."
     }
 ]

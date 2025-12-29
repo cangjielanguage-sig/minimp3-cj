@@ -1,11 +1,11 @@
 # MP3解码器 - 仓颉语言实现
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![License: CC0-1.0](https://img.shields.io/badge/License-CC0%201.0-lightgrey.svg)](http://creativecommons.org/publicdomain/zero/1.0/)
 [![Cangjie](https://img.shields.io/badge/Language-Cangjie-blue.svg)](https://gitcode.com/Cangjie)
 
 一个完全由仓颉语言实现的高性能MP3解码器，参照著名的[minimp3](https://github.com/lieff/minimp3) C库重新实现。该项目提供了完整的MP3音频解码功能，支持将MP3文件转换为PCM音频数据。
 
-并在其基础上增加输出为WAV音频文件支持。
+并在其基础上增加输出为WAV音频文件支持(含文件IO)。
 
 本项目开发时测试使用仓颉SDK1.0.0版本
 
@@ -20,7 +20,7 @@
 
 由于仓颉语言对于数组索引类型要求Int64，而原C项目中大量使用32位的整型，为避免大量的显性类型转换，部分数据类型有一定适应性变更
 
-对于部分数学运算和高内存IO的地方，尽可能使用了基本库的实现，考虑到官方未来可能进行的基本库或者编译器优化，删除了原本造的轮子
+对于部分数学运算和高内存IO的地方，尽可能使用了基本库的实现，考虑到仓颉未来可能进行的基本库或者编译器优化，删除了原本造的轮子
 （这里没有太具体的对比与原版性能，有兴趣的朋友可以尝试一下，相关的建议也可以在issue中提出或者提交代码）
 
 
@@ -29,7 +29,7 @@
 ### 核心组件
 
 - **minimp3.cj**: 核心解码引擎，包含完整的MP3解码算法和底层API
-- **mp3file.cj**: 高级API函数，提供文件操作和WAV输出功能
+- **mp3file.cj**: 便捷API函数，为方便直接使用，提供文件操作和WAV输出功能
 - **macros/header_macros.cj**: 宏定义和常量声明
 - **tests/**: 单元测试套件
 
